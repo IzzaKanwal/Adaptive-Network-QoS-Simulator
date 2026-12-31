@@ -1,0 +1,6 @@
+flow_id,application,demand,priority,weight,arrival_time,duration
+F01,Video Call,8,3,5,0,5
+F02,Download,15,1,1,1,4
+F03,Online Gaming,5,2,3,2,6
+F04,Web Browsing,3,1,2,3,4
+F05,Video Streaming,12,2,4,4,5

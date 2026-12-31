@@ -1,0 +1,202 @@
+2026-12-31 20:10:19,112 | INFO | Simulation started.
+2026-12-31 20:10:19,112 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:10:19,112 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:10:19,112 | INFO | Time 5 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:10:19,112 | INFO | Simulation completed.
+2026-12-31 20:13:48,909 | INFO | Simulation started.
+2026-12-31 20:13:48,917 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:13:48,917 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:13:48,918 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:13:48,918 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:13:48,918 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:13:48,918 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:13:48,918 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:13:48,918 | INFO | Simulation completed.
+2026-12-31 20:19:28,578 | INFO | Simulation started.
+2026-12-31 20:19:28,588 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:19:28,588 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:19:28,588 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 2 | Flow F03 | State changed: Pending -> Active
+2026-12-31 20:19:28,588 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 2 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,588 | INFO | Time 3 | Flow F04 | State changed: Pending -> Active
+2026-12-31 20:19:28,589 | INFO | Time 3 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 3 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 3 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 3 | Flow F04 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F05 | State changed: Pending -> Active
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F04 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,589 | INFO | Time 4 | Flow F05 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 5 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:19:28,590 | INFO | Time 5 | Flow F02 | State changed: Active -> Finished
+2026-12-31 20:19:28,590 | INFO | Time 5 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 5 | Flow F04 | Allocated bandwidth: 3.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 5 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 6 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 6 | Flow F04 | Allocated bandwidth: 3.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 6 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,590 | INFO | Time 7 | Flow F04 | State changed: Active -> Finished
+2026-12-31 20:19:28,591 | INFO | Time 7 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:19:28,591 | INFO | Time 7 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,591 | INFO | Time 8 | Flow F03 | State changed: Active -> Finished
+2026-12-31 20:19:28,591 | INFO | Time 8 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:19:28,591 | INFO | Simulation completed.
+2026-12-31 20:21:30,540 | INFO | Simulation started.
+2026-12-31 20:21:30,544 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:21:30,554 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,554 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,554 | INFO | Time 3 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:21:30,555 | INFO | Time 3 | Flow F03 | State changed: Pending -> Active
+2026-12-31 20:21:30,555 | INFO | Time 3 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 3 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 3 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 4 | Flow F05 | State changed: Pending -> Active
+2026-12-31 20:21:30,555 | INFO | Time 4 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 4 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 4 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 4 | Flow F05 | Allocated bandwidth: 9 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 5 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,555 | INFO | Time 5 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 5 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 5 | Flow F05 | Allocated bandwidth: 9 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 6 | Flow F05 | State changed: Active -> Finished
+2026-12-31 20:21:30,556 | INFO | Time 6 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 6 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 6 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 7 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 7 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 7 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 8 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:21:30,556 | INFO | Time 8 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 8 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 9 | Flow F02 | State changed: Active -> Finished
+2026-12-31 20:21:30,556 | INFO | Time 9 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 10 | Flow F04 | State changed: Pending -> Active
+2026-12-31 20:21:30,556 | INFO | Time 10 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 10 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,556 | INFO | Time 11 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 11 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 12 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 12 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 13 | Flow F03 | State changed: Active -> Finished
+2026-12-31 20:21:30,557 | INFO | Time 13 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 14 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 15 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 16 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 17 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 18 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Time 19 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:21:30,557 | INFO | Simulation completed.
+2026-12-31 20:27:05,927 | INFO | Simulation started.
+2026-12-31 20:27:05,944 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:27:05,944 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:27:05,944 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:27:05,944 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:05,944 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:05,944 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:05,945 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:05,945 | INFO | Simulation completed.
+2026-12-31 20:27:37,134 | INFO | Simulation started.
+2026-12-31 20:27:37,134 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:27:37,134 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:27:37,135 | INFO | Time 5 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:27:37,135 | INFO | Simulation completed.
+2026-12-31 20:27:46,036 | INFO | Simulation started.
+2026-12-31 20:27:46,037 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:27:46,037 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:27:46,037 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 2 | Flow F03 | State changed: Pending -> Active
+2026-12-31 20:27:46,037 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 2 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,037 | INFO | Time 3 | Flow F04 | State changed: Pending -> Active
+2026-12-31 20:27:46,037 | INFO | Time 3 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 3 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 3 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 3 | Flow F04 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F05 | State changed: Pending -> Active
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F01 | Allocated bandwidth: 8.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F02 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F03 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F04 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 4 | Flow F05 | Allocated bandwidth: 0.0 Mbps
+2026-12-31 20:27:46,038 | INFO | Time 5 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:27:46,038 | INFO | Time 5 | Flow F02 | State changed: Active -> Finished
+2026-12-31 20:27:46,039 | INFO | Time 5 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 5 | Flow F04 | Allocated bandwidth: 3.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 5 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 6 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 6 | Flow F04 | Allocated bandwidth: 3.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 6 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 7 | Flow F04 | State changed: Active -> Finished
+2026-12-31 20:27:46,039 | INFO | Time 7 | Flow F03 | Allocated bandwidth: 5.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 7 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Time 8 | Flow F03 | State changed: Active -> Finished
+2026-12-31 20:27:46,039 | INFO | Time 8 | Flow F05 | Allocated bandwidth: 12.0 Mbps
+2026-12-31 20:27:46,039 | INFO | Simulation completed.
+2026-12-31 20:28:02,109 | INFO | Simulation started.
+2026-12-31 20:28:02,109 | INFO | Time 1 | Flow F02 | State changed: Pending -> Active
+2026-12-31 20:28:02,109 | INFO | Time 1 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,109 | INFO | Time 2 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,109 | INFO | Time 3 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:28:02,109 | INFO | Time 3 | Flow F03 | State changed: Pending -> Active
+2026-12-31 20:28:02,109 | INFO | Time 3 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 3 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 3 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 4 | Flow F05 | State changed: Pending -> Active
+2026-12-31 20:28:02,110 | INFO | Time 4 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 4 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 4 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 4 | Flow F05 | Allocated bandwidth: 9 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 5 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 5 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 5 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 5 | Flow F05 | Allocated bandwidth: 9 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 6 | Flow F05 | State changed: Active -> Finished
+2026-12-31 20:28:02,110 | INFO | Time 6 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 6 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 6 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 7 | Flow F01 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 7 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 7 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 8 | Flow F01 | State changed: Active -> Finished
+2026-12-31 20:28:02,110 | INFO | Time 8 | Flow F02 | Allocated bandwidth: 5 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 8 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 9 | Flow F02 | State changed: Active -> Finished
+2026-12-31 20:28:02,110 | INFO | Time 9 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 10 | Flow F04 | State changed: Pending -> Active
+2026-12-31 20:28:02,110 | INFO | Time 10 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 10 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 11 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 11 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 12 | Flow F03 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 12 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 13 | Flow F03 | State changed: Active -> Finished
+2026-12-31 20:28:02,110 | INFO | Time 13 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 14 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 15 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 16 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 17 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,110 | INFO | Time 18 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,111 | INFO | Time 19 | Flow F04 | Allocated bandwidth: 2 Mbps
+2026-12-31 20:28:02,111 | INFO | Simulation completed.
+2026-12-31 20:29:05,207 | INFO | Simulation started.
+2026-12-31 20:29:05,253 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:29:05,253 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,253 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,253 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,253 | INFO | Simulation completed.
+2026-12-31 20:29:05,253 | INFO | Simulation started.
+2026-12-31 20:29:05,253 | INFO | Time 0 | Flow F01 | State changed: Pending -> Active
+2026-12-31 20:29:05,254 | INFO | Time 0 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,254 | INFO | Time 1 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,254 | INFO | Time 2 | Flow F01 | Allocated bandwidth: 8 Mbps
+2026-12-31 20:29:05,254 | INFO | Simulation completed.
